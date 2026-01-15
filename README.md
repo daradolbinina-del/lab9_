@@ -23,7 +23,8 @@
 5. **Конец**
    
 ### Блок-схема
-<img width="669" height="711" alt="image" src="https://github.com/user-attachments/assets/152f4ce2-562b-4437-b2b5-a9634874b917" />
+<img width="568" height="821" alt="image" src="https://github.com/user-attachments/assets/726c2b8e-428c-4b4c-a6f4-967989676364" />
+
 
 
 
